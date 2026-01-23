@@ -1,0 +1,27 @@
+@import "tailwindcss"; /* The new v4 single-line import */
+
+/* --- Custom Theme Overrides for v4 --- */
+@theme {
+  --font-sans: 'Cinzel', serif;
+  --font-serif: 'Crimson Text', serif;
+}
+
+/* --- Your Global Styles --- */
+body {
+  margin: 0;
+  background-color: #0c0a09;
+  color: #e7e5e4;
+  font-family: var(--font-sans); /* Ensures the font applies */
+}
+
+/* --- The Sci-Fi Cut Corners --- */
+.clip-path-polygon {
+  clip-path: polygon(
+    20px 0, 
+    100% 0, 
+    100% calc(100% - 20px), 
+    calc(100% - 20px) 100%, 
+    0 100%, 
+    0 20px
+  );
+}
